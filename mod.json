@@ -1,8 +1,9 @@
 {
-	"geode": "6.0.0-beta.1",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
+  "mac": "2.2091,
 		"ios": "2.2091"
 	},
 	"id": "oki3ed.rbg",
@@ -15,8 +16,8 @@
 		"source": "https://github.com/oki333ed/Rand-BG-Color"
 	},
     "dependencies": {
-        "geode.node-ids": ">=v1.23.3",
-        "uproxide.happy_textures": ">=2.1.11"
+        "geode.node-ids": ">=v1.25.1",
+        "uproxide.happy_textures": ">=2.1.15-beta.1"
     },
 	"settings": {
 		"layers": {
