@@ -68,7 +68,7 @@ class $modify(CCLayer) {
     void onEnter() override {
         CCLayer::onEnter();
 
-        std::string typeName = getObjectName(this);
+        std::string_view typeName = getObjectName(this);
 
         if (
             (exact_cast<GauntletLayer*>(this) && !Mod::get()->getSettingValue<bool>("gauntletlayer")) ||
