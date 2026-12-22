@@ -92,22 +92,22 @@ class $modify(CCLayer) {
         ccColor3B randomColor = getRandomColor(colorsJson);
 
         if (Mod::get()->getSettingValue<bool>("loadinglayer")) {
-            if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("bg-texture"))) {
+            if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("bg-texture")) || Mod::get()->getSettingValue<bool>("enabled")) {
                 sprite->setColor(randomColor);
             }
         }
 
-        if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("background"))) {
+        if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("background")) || Mod::get()->getSettingValue<bool>("enabled")) {
             sprite->setColor(randomColor);
         }
 
-        if (Mod::get()->getSettingValue<bool>("cvoltonbetterinfobackground")) {
-            if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("cvolton.betterinfo/background"))) {
+        if (Mod::get()->getSettingValue<bool>("cvoltonbetterinfobackground") || Mod::get()->getSettingValue<bool>("enabled")) {
+            if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("cvolton.betterinfo/background")) || Mod::get()->getSettingValue<bool>("enabled")) {
                 sprite->setColor(randomColor);
             }
         }
 
-        if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("bg"))) {
+        if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("bg")) || Mod::get()->getSettingValue<bool>("enabled")) {
             sprite->setColor(randomColor);
         }
 
