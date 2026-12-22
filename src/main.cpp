@@ -89,7 +89,7 @@ class $modify(CCLayer) {
             return;
 
         std::string colorsJson = Mod::get()->getSettingValue<std::string>("colors");
-        ccColor3B randomColor = getRandomColorFromSetting(colorsJson);
+        ccColor3B randomColor = getRandomColor(colorsJson);
 
         if (Mod::get()->getSettingValue<bool>("loadinglayer")) {
             if (auto sprite = typeinfo_cast<CCSprite*>(this->getChildByIDRecursive("bg-texture"))) {
